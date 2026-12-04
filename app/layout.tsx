@@ -1,21 +1,25 @@
 import type { Metadata } from "next";
 import "@fontsource/dm-sans/latin-400.css";
+import "@fontsource/dm-sans/latin-ext-400.css";
 import "@fontsource/dm-sans/latin-500.css";
+import "@fontsource/dm-sans/latin-ext-500.css";
 import "@fontsource/cormorant-garamond/latin-400.css";
+import "@fontsource/cormorant-garamond/latin-ext-400.css";
 import "@fontsource/cormorant-garamond/latin-400-italic.css";
+import "@fontsource/cormorant-garamond/latin-ext-400-italic.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "JAPAN VIEW — My Dream Destination",
+  title: "JAPAN VIEW — Điểm đến trong mơ",
   description:
-    "A quiet place to dream of Japan. Explore beautiful places, collect your someday memories, and find a little inspiration for the journey.",
+    "Một góc bình yên để mơ về Nhật Bản. Khám phá những miền đất đẹp, lưu lại ước mơ và tìm cảm hứng cho hành trình phía trước.",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="vi" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
